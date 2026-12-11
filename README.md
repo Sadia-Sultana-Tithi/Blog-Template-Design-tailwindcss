@@ -1,40 +1,67 @@
-## TrendTalk: A Modern Blog Template Built with Tailwind CSS
-TrendTalk is a sleek and modern blog template designed to help you share your thoughts, ideas, and stories with the world. Built using Tailwind CSS, this template offers a highly customizable and responsive design that adapts to any device or screen size.
+# TrendTalk: Blog Template with Tailwind CSS
 
-## Features:
-- Clean and minimalistic design with a focus on readability
-- Fully responsive layout that works seamlessly on desktop, tablet, and mobile devices
-- Customizable color scheme and typography using Tailwind CSS utility classes
-- Modular design with reusable components for easy maintenance and updates
-- Supports popular blog features such as categories, tags, and search functionality
-- Easy to integrate with your favorite blogging platform or CMS
-- 
-## Why use TrendTalk?
-- Get started with a professional-looking blog in no time
-- Focus on writing great content while we handle the design and layout
-- Easily customize the template to fit your personal brand and style
-- Take advantage of Tailwind CSS's powerful utility classes to speed up your development process
+A clean, responsive blog front end built with **HTML and Tailwind CSS**. It has two pages: a home page with sidebars, and an article page.
 
-## Screenshot
-![Website template](img/index.png)
-![Website template](img/view.png)
+![Home page](img/index.png)
 
-## Getting Started:
-- Clone or download the repository
-- Install the necessary dependencies using npm install or yarn install
-- Customize the template to fit your needs using Tailwind CSS utility classes
-- Integrate with your favorite blogging platform or CMS
-- Start writing and sharing your amazing content with the world!
+## Pages
 
-## License:
-TrendTalk is licensed under the MIT License, which means you can use, modify, and distribute the template freely for personal or commercial purposes.
+| Page | Contents |
+|---|---|
+| [`src/index.html`](src/index.html) | navigation with search box, category list with post counts, random posts, a featured article, a grid of recent posts, social links, popular posts and a tag cloud |
+| [`src/view.html`](src/view.html) | single-article layout with header image, body text and sidebar |
 
-## Contributing:
-If you'd like to contribute to TrendTalk, please fork the repository and submit a pull request with your changes. We'd love to see how you customize and extend the template!
+![Article page](img/view.png)
 
-## Issues:
-If you encounter any issues or have questions about the template, please open an issue in the repository and we'll do our best to help you out.
+## Features
 
+- **Responsive layout**: three columns on large screens. On phones and tablets the content stacks, with the article first and the sidebars after it, and the navigation condenses (search box and labels hidden).
+- Card-based design with hover states, rounded corners and subtle shadows
+- Typography with *Poppins* and *Roboto* (Google Fonts) plus a serif for headlines
+- Icons from Font Awesome
+- Optimised images: photos resized to at most 1600 px and saved as progressive JPEGs (2.6 MB in total instead of 24 MB)
+- Relative asset paths, so the pages work when opened locally and on GitHub Pages
 
+<p align="center"><img src="screenshots/home-mobile.jpg" width="260" alt="Mobile view"></p>
 
+## Getting started
 
+```bash
+git clone https://github.com/Sadia-Sultana-Tithi/Blog-Template-Design-tailwindcss.git
+cd Blog-Template-Design-tailwindcss
+npm install          # installs the Tailwind CSS CLI
+npm run dev          # rebuilds src/output.css whenever the HTML changes
+```
+
+Then open `src/index.html` in your browser. The compiled `src/output.css` is committed, so you can also open the pages without installing anything.
+
+## Project structure
+
+```
+src/index.html      home page
+src/view.html       article page
+src/input.css       Tailwind entry file (@tailwind base/components/utilities)
+src/output.css      compiled CSS used by the pages
+tailwind.config.js  content paths and custom font families
+img/                images and screenshots
+```
+
+## Customising
+
+- Colours, spacing and typography: edit the utility classes in the HTML, or extend the theme in `tailwind.config.js`
+- Fonts: change the Google Fonts link in the `<head>` and the `fontFamily` entries in the config
+- Content: posts, categories and tags are static HTML and can be replaced with your own
+
+## Ideas for extension
+
+- Make the search box and tag filters functional with JavaScript
+- Generate the post lists from a JSON file or a static-site generator (e.g. Eleventy or Astro)
+- Add a dark mode with Tailwind's `dark:` variant
+
+## License
+
+MIT
+
+## Author
+
+[Sadia Sultana](https://github.com/Sadia-Sultana-Tithi)

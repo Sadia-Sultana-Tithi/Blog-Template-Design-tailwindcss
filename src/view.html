@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrendTalk | Article</title>
   <link href="./output.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,12 +13,12 @@
 <body>
     <!-- Header navbar  -->
     <nav class="bg-white shadow-sm shadow-slate-300">
-        <div class="container mx-auto px-4 py-3 flex items-center">
-            <a href="#">
-                <img src="/img/logo.png" alt="logo" class="h-16 w-16"> 
+        <div class="container mx-auto px-4 py-3 flex items-center flex-wrap gap-y-2">
+            <a href="index.html">
+                <img src="../img/logo.png" alt="TrendTalk logo" class="h-12 w-12 md:h-16 md:w-16"> 
             </a>
-            <div class="flex items-center justify-between ml-24 ">
-                <a href="#" class="flex items-center font-semibold text-sm
+            <div class="flex items-center justify-between ml-4 md:ml-24 ">
+                <a href="index.html" class="flex items-center font-semibold text-sm
                 hover:text-blue-700 transition">
                     <span class="mr-2">
                         <i class="fas fa-home"></i>
@@ -25,7 +26,7 @@
                     HOME
                 </a>
             </div>
-            <div class="ml-12 flex ">
+            <div class="ml-4 md:ml-12 flex ">
                 <a href="#" class="flex items-center font-semibold text-sm
                 hover:text-blue-700 transition">
                     <span class="mr-2">
@@ -34,7 +35,7 @@
                     FILE
                 </a>
             </div>
-            <div class="ml-12 flex ">
+            <div class="ml-4 md:ml-12 flex ">
                 <a href="#" class="flex items-center font-semibold text-sm
                 hover:text-blue-700 transition">
                     <span class="mr-2">
@@ -43,7 +44,7 @@
                     CONTACT
                 </a>
             </div>
-            <div class="relative ml-auto">
+            <div class="relative ml-auto hidden md:block">
                 <span class="absolute left-3 top-2 text-sm text-gray-600">
                     <i class="fas fa-search"></i>
                 </span>
@@ -51,23 +52,23 @@
                        class="block w-full rounded-2xl pl-11 pr-2 py-2 focus:outline-none
                       bg-gray-200 text-sm text-gray-600 shadow-sm shadow-slate-300">
             </div>
-            <div class="ml-5">
-                <a href="#" class="flex items-center font-semibold text-md
+            <div class="ml-auto md:ml-5">
+                <a href="#" class="flex items-center font-semibold text-sm md:text-md
                  text-gray-900 hover:text-blue-700 transition">
                     <span class="mr-2">
                         <i class="far fa-user"></i>
                     </span>
-                    Login/Register
+                    <span class="hidden sm:inline">Login/Register</span>
                 </a>
             </div>
         </div>
     </nav>
     <!-- end nav bar   -->
     <div class="py-12 bg-gray-200">
-        <div class="container mx-auto px-4 flex">
+        <div class="container mx-auto px-4 flex flex-col xl:flex-row">
 
             <!-- start main section  -->
-            <div class="xl:w-9/12 lg:w-9/12 w-full xl:ml-6 lg:mr-6">
+            <div class="xl:w-9/12 w-full xl:mr-6">
                 <div class="flex bg-white px-3 py-4 justify-between items-center rounded-sm">
                     <h5 class="text-xl font-semibold font-serif">
                         Technology
@@ -81,7 +82,7 @@
                 <!-- start blog post  -->
                  <div class=" rounded-sm overflow-hidden bg-white shadow-sm">
                     <a href="/src/view.html" class="block rounded-md overflow-hidden ">
-                        <img src="/img/image2.jpg" alt="" class="w-full h-96 object-cover
+                        <img src="../img/image2.jpg" alt="" class="w-full h-96 object-cover
                         transform hover:scale-110 transition duration-500">
                     </a>
                     <div class="p-4 pb-5">
@@ -160,7 +161,7 @@
                      <div class="space-y-5">
                         <div class="flex items-center border-b pb-5 border-gray-300">
                             <div class="w-12 h-12 flex-shrink-0">
-                                <img src="/img/image18.jpg" alt="" class="w-full h-full rounded-full">
+                                <img src="../img/image18.jpg" alt="" class="w-full h-full rounded-full">
                             </div>
                             <div class="flex-grow pl-4">
                                 <h4 class="text-base font-serif">Hasan Ali</h4>
@@ -182,7 +183,7 @@
                         </div>
                         <div class="flex items-center border-b pb-5 border-gray-300">
                             <div class="w-12 h-12 flex-shrink-0">
-                                <img src="/img/image16.jpg" alt="" class="w-full h-full rounded-full">
+                                <img src="../img/image16.jpg" alt="" class="w-full h-full rounded-full">
                             </div>
                             <div class="flex-grow pl-4">
                                 <h4 class="text-base font-serif">Ethin Doe</h4>
@@ -204,7 +205,7 @@
                         </div>
                         <div class="flex items-center border-b pb-5 border-gray-300">
                             <div class="w-12 h-12 flex-shrink-0">
-                                <img src="/img/image17.jpg" alt="" class="w-full h-full rounded-full">
+                                <img src="../img/image17.jpg" alt="" class="w-full h-full rounded-full">
                             </div>
                             <div class="flex-grow pl-4">
                                 <h4 class="text-base font-serif">Ahad Reza Mir</h4>
@@ -250,7 +251,7 @@
            
 
             <!-- start right section  -->
-            <div class="lg:w-3/12 w-full mt-8 lg:mt-0">
+            <div class="xl:w-3/12 w-full mt-8 xl:mt-0">
 
                 <!-- start social plugin  -->
                 <div class="w-full bg-white shadow-sm rounded-xl p-4">
@@ -375,7 +376,7 @@
                     <div class="mt-4">
                         <a href="#" class="flex group mt-4 ml-4">
                             <div class="flex-shrink-0">
-                                <img src="/img/image8.jpg" alt="" class="rounded h-14 w-20 hover:brightness-200">
+                                <img src="../img/image8.jpg" alt="" class="rounded h-14 w-20 hover:brightness-200">
                             </div>
                             <div class="flex-grow pl-3">
                                 <h5 class="text-md leading-5 block font-serif 
@@ -392,7 +393,7 @@
                         </a>
                         <a href="#" class="flex group mt-4 ml-4">
                             <div class="flex-shrink-0">
-                                <img src="/img/image9.jpg" alt="" class="rounded h-14 w-20 hover:brightness-200">
+                                <img src="../img/image9.jpg" alt="" class="rounded h-14 w-20 hover:brightness-200">
                             </div>
                             <div class="flex-grow pl-3">
                                 <h5 class="text-md leading-5 block font-serif 
@@ -409,7 +410,7 @@
                         </a>
                         <a href="#" class="flex group mt-4 ml-4">
                             <div class="flex-shrink-0">
-                                <img src="/img/image10.jpg" alt="" class="rounded h-14 w-20 hover:brightness-200">
+                                <img src="../img/image10.jpg" alt="" class="rounded h-14 w-20 hover:brightness-200">
                             </div>
                             <div class="flex-grow pl-3">
                                 <h5 class="text-md leading-5 block font-serif 
